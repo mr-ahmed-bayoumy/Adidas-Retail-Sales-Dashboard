@@ -1,16 +1,9 @@
-<div align="center">
-
-<!-- 📸 حط هنا صورة الكفر: Adidas Retail Sales Dashboard Cover.webp -->
-
-
-# 👟 Adidas Retail Sales Performance Dashboard (Power BI)
+# Adidas Retail Sales Performance Dashboard
 
 [![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 
-**Track • Analyze • Drive Growth**
-
-An interactive multi-page **Power BI** dashboard analyzing retail sales performance, product profitability after discounts, employee sales contribution, and customer distribution across key cities and branches.
+**An interactive multi-page **Power BI** dashboard analyzing retail sales performance, product profitability after discounts, employee sales contribution, and customer distribution across key cities and branches.**
 
 <img width="1672" height="941" alt="Adidas Retail Sales Dashboard Cover" src="https://github.com/user-attachments/assets/e4893e5d-2611-46e8-a037-88a3d747f91c" />
 
